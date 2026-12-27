@@ -1,7 +1,7 @@
 class Mods < Formula
   desc "AI agent for your terminal"
   homepage "https://github.com/panjie/mods"
-  version "5.2.0"
+  version "5.5.0"
   license "MIT"
   head "https://github.com/panjie/mods.git", branch: "main" do
     depends_on "go" => :build
@@ -9,23 +9,23 @@ class Mods < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/panjie/mods/releases/download/v5.2.0/mods_5.2.0_Darwin_arm64.tar.gz"
-      sha256 "3330dd6dfdebca559fb0eb23e2d76a51dcd7719cdd511e7446feb3b42dfef23c"
+      url "https://github.com/panjie/mods/releases/download/v5.5.0/mods_5.5.0_Darwin_arm64.tar.gz"
+      sha256 "2b2ba943005e2141452b33739ace13317729974cf0654aa0cdf3f7da29810a23"
     end
     on_intel do
-      url "https://github.com/panjie/mods/releases/download/v5.2.0/mods_5.2.0_Darwin_x86_64.tar.gz"
-      sha256 "5f7d7065cfa5593649cc89636fa74dc88d08b77b32398617d377b54e9a54f388"
+      url "https://github.com/panjie/mods/releases/download/v5.5.0/mods_5.5.0_Darwin_x86_64.tar.gz"
+      sha256 "2f62b69fe5887e6f866f777b43ccf7336f101abae6f259b73dbef8f2f6bae359"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/panjie/mods/releases/download/v5.2.0/mods_5.2.0_Linux_arm64.tar.gz"
-      sha256 "8a089ad712a9624d179407231e8934ebec7f464083b317fa04f5b1b07acde22b"
+      url "https://github.com/panjie/mods/releases/download/v5.5.0/mods_5.5.0_Linux_arm64.tar.gz"
+      sha256 "51968622f579b8779677dac4fe4bf6f0ef1c70869bba27b71fa8ea39c959121b"
     end
     on_intel do
-      url "https://github.com/panjie/mods/releases/download/v5.2.0/mods_5.2.0_Linux_x86_64.tar.gz"
-      sha256 "e12ebb150cabdc01591c6f8072bde15b30161e39edb36bb87fe27767291f4660"
+      url "https://github.com/panjie/mods/releases/download/v5.5.0/mods_5.5.0_Linux_x86_64.tar.gz"
+      sha256 "e2bcba4c3486189d7744cfbb58bbb7e617588cc19b3ac4aadeb6778df3f911be"
     end
   end
 
